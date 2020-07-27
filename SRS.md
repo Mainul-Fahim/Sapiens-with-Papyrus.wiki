@@ -127,9 +127,9 @@ Confirmation/Acceptance:
 3.	Prewritten replies which will help the Chabot’s. Auto generate mail for new offers to the users. 
 4.	Ban user option for violating rules. 
 ### All Users: 
-	**As** a User.
-	**I want** to have a full support to know more information about the service and communication.
-	**So that** I can decide easily about purchasing and other services.
+**As** a User.
+**I want** to have a full support to know more information about the service and communication.
+**So that** I can decide easily about purchasing and other services.
 Confirmation/Acceptance:  
 1.	A Chabot to communicate easily.
 2.	Mail notification for new offers.
