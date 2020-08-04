@@ -75,7 +75,8 @@ A search bar where-
 1.	He/she can write the name of the book from our catalogue and the search bar will suggest one. 
 2.	It will also suggest the other functionalities like about customization option which we will describe later on or the tracking the orders and so on. 
 ### PDF Link Box: 
-1.      If the book is not in our storage then there is another option of pdf link drop. Which will help to get the pdf version of the book and print it. 
+1.      If the book is not in our storage then there is another option of pdf link drop. 
+        Which will help to get the pdf version of the book and print it. 
 2.	Once the pdf link is dropped then our storage will upgrade that. Which means a new book will be added. 
 ### Customization:
  Either the book is on our storage or the pdf version the customer will get-
@@ -101,13 +102,15 @@ Once the customer has confirmed an order it will take three steps-
 1.	After certain of purchasing the book the customer will be asked to write review the book and rate the book. 
 2.	It will help the other customers to make decision before purchasing it. 
 ### Discussion Forum: 
-        There will be a discussion forum for the readers and premium customers where they can ask or put their thoughts over a certain topic. 
+        Discussion forum for the readers and premium customers where 
+        they can ask or put their thoughts over certain topic. 
 **Subscription:** 
-1.        This is only for those who want to be the Premium User. This will include- 
-        The subscribe user will get special discounted price over every product. 
-        Free delivery until subscription end. 
-2.      Can publish own book or Comic.
-3.      One can also submit writings for monthly magazine(Technology, Business, Cultural).
+1.        This is only for those who want to be the premium user.
+          This will include-
+          the subscriber user will get special discounted price over every product.
+          Free delivery until subscription end. 
+2.      Can publish own book or comic.
+3.      One can also submit writings for monthly magazine(Technology, business, culture).
 
 ### Author:
 **As** an Author
