@@ -69,13 +69,14 @@ The web application has three types of users (consumer based) the Authors, the n
 ### Normal User/Premium User: 
 **As** a normal user or Premium User
 **I want** to purchase my own customized books and also have the leverage of putting my thoughts on it. **So that** I can have my own customize books which meets my comfort of reading and also with the feedback the other users can make decision easily before having it. 
-Confirmation/Acceptance:  
+### Confirmation/Acceptance:  
 ### Search: 
 A search bar where-
 1.	He/she can write the name of the book from our catalogue and the search bar will suggest one. 
 2.	It will also suggest the other functionalities like about customization option which we will describe later on or the tracking the orders and so on. 
-### PDF Link Box: If the book is not in our storage then there is another option of pdf link drop. Which will help to get the pdf version of the book and print it. 
-1.	Once the pdf link is dropped then our storage will upgrade that. Which means a new book will be added. 
+### PDF Link Box: 
+1.      If the book is not in our storage then there is another option of pdf link drop. Which will help to get the pdf version of the book and print it. 
+2.	Once the pdf link is dropped then our storage will upgrade that. Which means a new book will be added. 
 ### Customization:
  Either the book is on our storage or the pdf version the customer will get-
 1.	An own customization option where the size of fonts, page size, types of page, the thickness of the page and many other options.
@@ -100,17 +101,20 @@ Once the customer has confirmed an order it will take three steps-
 1.	After certain of purchasing the book the customer will be asked to write review the book and rate the book. 
 2.	It will help the other customers to make decision before purchasing it. 
 ### Discussion Forum: 
-There will be a discussion forum for the readers and premium customers where they can ask or put their thoughts over a certain topic. 
-**Subscription:** This is only for those who want to be the Premium User. This will include- 
-The subscribe user will get special discounted price over every product. 
-Free delivery until subscription end. 
+        There will be a discussion forum for the readers and premium customers where they can ask or put their thoughts over a certain topic. 
+**Subscription:** 
+1.        This is only for those who want to be the Premium User. This will include- 
+        The subscribe user will get special discounted price over every product. 
+        Free delivery until subscription end. 
+2.      Can publish own book or Comic.
+3.      One can also submit writings for monthly magazine(Technology, Business, Cultural).
 
 ### Author:
 **As** an Author
 **I want** to print option to publish my own book. 
 **So that** it can be my own publication and I don’t have to wait for the publishers to publish my book. 
 
-Confirmation/Acceptance:  
+### Confirmation/Acceptance:  
 1. A publish request option where the authors can submit their doc file of the book. 
 2. A page for the rising stars where the author has to write down the summary of the book which help the other users to buy the book or not. 
 3. Own customization option and number of books to print. 
@@ -125,13 +129,15 @@ Confirmation/Acceptance:
 1.	Specific Id generates for every customer. Login and Logout time of admin user which will help to determine how many hours he/she worked. 
 2.	Filter option for comments and review. 
 3.	Prewritten replies which will help the Chabot’s. Auto generate mail for new offers to the users. 
-4.	Ban user option for violating rules. 
+4.	Ban user option for violating rules.
+5.      Access to all E-books(Comic, Monthly magazine).
+6.      But the user has to pay when he/she needs physical copy.
 ### All Users: 
 **As** a User.
 **I want** to have a full support to know more information about the service and communication.
 **So that** I can decide easily about purchasing and other services.
-Confirmation/Acceptance:  
-1.	A Chabot to communicate easily.
+### Confirmation/Acceptance:  
+1.	A Chatbot to communicate easily.
 2.	Mail notification for new offers.
 3.	Registration which includes mail, password, phone number and address.
 
