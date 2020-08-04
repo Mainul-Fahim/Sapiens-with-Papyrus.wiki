@@ -1,0 +1,33 @@
+**Date/Location**: 05-08-2020 at 5 PM at Slack(Online)
+**Attendees**: Syed Ragib Israq (RI), Mainul Islam Fahim(MF), Taufiqur Rahman Anik(TR),Faria Rahman Piu(FP).
+**Start Time**: 5 PM Finish Time: 5:45 PM
+
+**Information Updates/Reminders**
+•	The next 4-5 weeks, we are going to work together on a project.
+•	Everyone should be able to use git, GitHub wiki’s, Trello, Slack.
+•	Everyone should have the knowledge of basics of Python Programming language.
+
+**Decisions Taken/Tasks done Previously**
+•	Python Programming language will be used in the project.
+•	Django framework will be used.
+•	SQLITE database will be used.
+•	(RI) created Slack.
+•	(MF) created different slack channels.
+•	(MF) created Trello boards and Git Repository.
+•	SRS uploaded on Git wiki.
+
+
+**Decisions Needed**
+•	Decision about the programming language that the team will use along with Python in the project.
+•	Decision about the tools/library (for implementation purposes) that the team will use in the project.
+•	Decision about the UI/UX design of the project.
+•	Decision about which payment gateway will use in the project.
+•	Decision about coding standards.
+•	Decision about documentation tool.
+•	Decision about the api integration.
+•	Decision about week-based work plan.
+**General Items**
+•	One/two team members will come up with one/two coding standards.
+•	One/two team members will come up with one/two Documentation tools.
+•	Create separate Slack channels for different actions.
+•	Create different Trello boards for different actions.
