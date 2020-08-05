@@ -126,7 +126,7 @@ Once the customer has confirmed an order it will take three steps-
 **As** an Admin User.
 **I want** to have a full control over the web application and user friendly. 
 **So that** it will be helpful to manage for the authorized admin users. 
-Confirmation/Acceptance:  
+### Confirmation/Acceptance:  
 1.	An authorized login option full name, ID and password. An email notification over every login. 
 2.	A stop request option where the admin has to specify a number of request after that the request will be stopped until he/she finish previewing every request. 
 1.	Specific Id generates for every customer. Login and Logout time of admin user which will help to determine how many hours he/she worked. 
