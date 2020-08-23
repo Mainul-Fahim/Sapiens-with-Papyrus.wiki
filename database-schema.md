@@ -1,1 +1,1 @@
-https://github.com/Mainul-Fahim/Sapiens-with-Papyrus/blob/master/database-diagram.jpeg
+https://github.com/Mainul-Fahim/Sapiens-with-Papyrus/blob/master/Database%20Schema.jpeg
