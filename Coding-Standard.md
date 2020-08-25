@@ -89,3 +89,8 @@ The order of model inner classes and standard methods should be as follows (noti
 * 	Testing — pytest
 * 	IDE — sublime,vim,pycharm
 * 	Debug — pdb
+# References
+* 	https://www.python.org/dev/peps/pep-0008/
+* 	https://google.github.io/styleguide/pyguide.html
+* 	https://www.chromium.org/chromium-os/python-style-guidelines
+* 	http://doc.pytest.org/en/latest/
