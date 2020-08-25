@@ -1,35 +1,72 @@
-## Naming Convention
-1.	Use meaningful names
-2.	Function and variable names in snake_case
-3.	Classname in PascalCase
-4.	Constants snake_case capitalized
-## Indentation/Space
-1.	Use 4 spaces for indentation(Python 3 disallows mixing the use of tabs and spaces for indentation)
-2.	Separate top level function and classes with two blank lines
-3.	Separate method definition inside class by one line
-4.	Maximum length of line should be less than 80 characters
-5.	There should be no trailing white spaces
-## Imports
-1.	Import from Python standard library(1st)
-2.	Import from core Django(2nd)
-3.	Import from 3rd party vendor(3rd)
-4.	Import from Django Apps(4th)(Current Project)
-5.	Avoid import *
-## Migrations
-1.	Do not modify the files created by makemigration command(do not add custom sql command)
-2.	Place custom sql command if needed in a separate file and do not mix it with the auto generated files from makemigration command
-3.	Forward and backward migration work only on auto generated files by makemigration command
-4.	Not all migration can be reversed
-5.	Add — database=<dbConfigName> always in your migration
-## Forward Migration
-1.	python manage.py migrate appname 0002 — settings=project.settings.<Env> — database=<dbConfigName>
-2.	python manage.py migrate appname 0003 — settings=project.settings.<Env> — database=<dbConfigName>
-3.	Suppose it added all the migration 0001.py , 0002.py , 0003.py , 0004.py
-## Backward Migration
+# Naming Convention
+* 	Use meaningful names
+* 	Function and variable names in snake_case
+* 	Classname in PascalCase
+* 	Constants snake_case capitalized
+* 	Use single quotes for strings, or a double quote if the string contains a single quote. Don’t waste time doing unrelated refactoring of existing code to conform to this style.	
+* Use underscores, not camelCase, for variable, function and method names (i.e. poll.get_unique_voters(), not poll.getUniqueVoters()).
+# Indentation/Space
+* 	Use 4 spaces for indentation(Python 3 disallows mixing the use of tabs and spaces for indentation)
+* 	Use four space hanging indentation rather than vertical alignment:
+* 	raise AttributeError(
+* 	    'Here is a multiline error message '
+* 	    'shortened for clarity.'
+* 	Separate top level function and classes with two blank lines
+* 	Separate method definition inside class by one line
+* 	Maximum length of line should be less than 80 characters
+* 	There should be no trailing white spaces
+* 	Break long lines using parentheses and indent continuation lines by 4 spaces. Include a trailing comma after the last import and put the closing parenthesis on its own line.
+* 	Use a single blank line between the last import and any module level code, and use two blank lines above the first function or class.
+
+# Test
+* 	In tests, use assertRaisesMessage() and assertWarnsMessage() instead of assertRaises() and assertWarns() so you can check the exception or warning message. Use assertRaisesRegex() and assertWarnsRegex() only if you need regular expression matching.
+* 	Use assertIs(…, True/False) for testing boolean values, rather than assertTrue() and assertFalse(), so you can check the actual boolean value, not the truthiness of the expression.
+
+# Template Style
+* 	In Django template code, put one (and only one) space between the curly brackets and the tag contents.
+Example :  {{  foo  }}
+# View style
+* 	In Django views, the first parameter in a view function should be called request.
+
+Example :   def my_view(request, foo):
+                     # ...
+
+# Model style
+* 	Field names should be all lowercase, using underscores instead of camelCase.
+Example :     class Person(models.Model):
+                              first_name = models.CharField(max_length=20)
+                              last_name = models.CharField(max_length=40)
+
+The order of model inner classes and standard methods should be as follows (noting that these are not all required):
+* 	All database fields
+* 	Custom manager attributes
+* 	class Meta
+* 	def __str__()
+	def save()
+* 	def get_absolute_url()
+* 	Any custom methods
+
+# Imports
+* 	Import from Python standard library(1st)
+* 	Import from core Django(2nd)
+* 	Import from 3rd party vendor(3rd)
+* 	Import from Django Apps(4th)(Current Project)
+* 	Avoid import *
+# Migrations
+* 	Do not modify the files created by makemigration command(do not add custom sql command)
+* 	Place custom sql command if needed in a separate file and do not mix it with the auto generated files from makemigration command
+* 	Forward and backward migration work only on auto generated files by makemigration command
+* 	Not all migration can be reversed
+* 	Add — database=<dbConfigName> always in your migration
+# Forward Migration
+* 	python manage.py migrate appname 0002 — settings=project.settings.<Env> — database=<dbConfigName>
+* 	python manage.py migrate appname 0003 — settings=project.settings.<Env> — database=<dbConfigName>
+* 	Suppose it added all the migration 0001.py , 0002.py , 0003.py , 0004.py
+# Backward Migration
 (Remove New migrations -0002.py , 0003.py , 0004.py)
-1.	python manage.py migrate appname 0001 — settings=project.settings.<Env> — database=<dbConfigName>
-## Response Status
-1.	Response message with status codes
+* 	python manage.py migrate appname 0001 — settings=project.settings.<Env> — database=<dbConfigName>
+# Response Status
+* 	Response message with status codes
 {
     ‘status’:’success|error’,
     ‘data’:{
@@ -37,20 +74,18 @@
             }, #one level
     ‘meta’:{} #any meta information that you want to pass
 }
-1.	200 OK — Success — GET/PUT — return resource/status message
-2.	201 Created — Success — POST — provide status message or return newly created object
-3.	204 No Content — Success — DELETE
-4.	304 Unchanged — Redirect — ALL — Indicates no changes since last request
-5.	400 Bad Request — Failure — GET/PUT/POST — invalid request, return error messages
-6.	401 Unauthorized — Failure — ALL — missing credentials/Authentication required
-7.	403 Forbidden — Failure — ALL — restricted content
-8.	404 Not Found — Failure — Resource not found
-9.	405 Method Not Allowed Failure — Failure — ALL — An invalid HTTP method was attempted
-
-## Tools/Extra
-1.	Code Quality — flake8
-2.	Environment Manager — venv
-3.	Testing — pytest
-4.	IDE — sublime,vim,pycharm
-5.	Debug — pdb
-
+* 	200 OK — Success — GET/PUT — return resource/status message
+* 	201 Created — Success — POST — provide status message or return newly created object
+* 	204 No Content — Success — DELETE
+* 	304 Unchanged — Redirect — ALL — Indicates no changes since last request
+* 	400 Bad Request — Failure — GET/PUT/POST — invalid request, return error messages
+* 	401 Unauthorized — Failure — ALL — missing credentials/Authentication required
+* 	403 Forbidden — Failure — ALL — restricted content
+* 	404 Not Found — Failure — Resource not found
+* 	405 Method Not Allowed Failure — Failure — ALL — An invalid HTTP method was attempted
+# Tools/Extra
+* 	Code Quality — flake8
+* 	Environment Manager — venv
+* 	Testing — pytest
+* 	IDE — sublime,vim,pycharm
+* 	Debug — pdb
