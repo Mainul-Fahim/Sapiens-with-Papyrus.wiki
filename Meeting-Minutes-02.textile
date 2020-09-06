@@ -1,0 +1,27 @@
+**Date/Location**: 06-08-2020 at 5 PM at Zoom(Online)
+**Attendees**: 
+               Syed Ragib Israq (RI), 
+               Mainul Islam Fahim(MF), 
+               Taufiqur Rahman Anik(TR),
+               Faria Rahman Piu(FP).
+**Start Time**: 5 PM Finish Time: 5:45 PM
+
+**Information Updates/Reminders**
+•	The next 14 days, we are going to finish our project.
+•	Everyone should be able push code on their github branch regularly.
+•	Everyone should have the knowledge of our all features.
+
+**Decisions Needed**
+•	Decision about the must implementable features.
+•	Decision about the tools/library (for implementation purposes) that are updated in the project.
+•	Decision about the Final UI/UX design of each page.
+•	Decision about payment gateway implementation.
+•	Decision about Unit Testing tool.
+•	Decision who will implement which feature.
+•	Decision about who will do the api integration.
+•	Decision about documentation.
+**General Items**
+•	One/two team members will complete the documentation.
+•	One/two team members will complete Unit testing.
+•	Timeline of completing each feature.
+
