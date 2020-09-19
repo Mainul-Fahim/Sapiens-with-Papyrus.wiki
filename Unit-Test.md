@@ -42,7 +42,7 @@ Finally, we will create an empty test case in
 
 `test_models.py. `
 
-# Step 2 — Testing our Code
+# Step 2 — Testing Code
 In this step, we will test the logic of the code written in the `models.py` file. In particular, we will be testing the save method of the Post model to ensure it creates the correct slug of a post’s title when called.
 
 Let’s begin by looking at the code you already have in your `models.py` file for the save method of the Post model:
@@ -64,11 +64,11 @@ This is an example of what can be tested. The more logic you add to your project
 # Step 3 — Using Django’s Test Client
 
 In this step we will have to write a test case that tests a view using the Django test client. The test client is a Python class that acts as a proxy web browser, allowing us to test our views and interact with your Django application the same way a user would. We can access the test client by referring to self.client in our test methods.
- We have to create a test case in test_views.py.
+ We have to create a test case in `test_views.py`.
 
- First, we have to open the test_views.py file:
+ First, we have to open the `test_views.py` file:
 
-  nano test_views.py
+  `nano test_views.py`
 
 Then we add the following:
 
@@ -80,15 +80,16 @@ The ViewsTestCase will then appear which contains a test_index_loads_properly me
 
 In this step, we created a test case for testing that the view rendering the index page works without errors. There are now two test cases in our test suite. In the next step we will run them to see their results.
 
-# Step 4 — Running Your Tests
+# Step 4 — Running Tests
 
 Now that we have finished building a suite of tests for the project, it is time to execute these tests and see their results. To run the tests, navigate to the blog folder (containing the application’s manage.py file):
 
-  cd ~/my_blog_app/blog
+`  cd ~/my_blog_app/blog`
 
 Then run them with:
 
-  python manage.py test
+`  python manage.py test`
+
 after that we will see the output along with time taken to run the function. if there is no error then it means the function has passed the testing. But if there is any error than that will also show in the output. then we can edit and fix the error and repeat the mentioned prosses to test again.
 
 # Conclusion
