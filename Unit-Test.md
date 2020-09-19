@@ -68,7 +68,7 @@ In this step we will have to write a test case that tests a view using the Djang
 
  First, we have to open the test_views.py file:
 
- $ nano test_views.py
+  nano test_views.py
 
 Then we add the following:
 
@@ -84,11 +84,11 @@ In this step, we created a test case for testing that the view rendering the ind
 
 Now that we have finished building a suite of tests for the project, it is time to execute these tests and see their results. To run the tests, navigate to the blog folder (containing the application’s manage.py file):
 
- $ cd ~/my_blog_app/blog
+  cd ~/my_blog_app/blog
 
 Then run them with:
 
- $ python manage.py test
+  python manage.py test
 after that we will see the output along with time taken to run the function. if there is no error then it means the function has passed the testing. But if there is any error than that will also show in the output. then we can edit and fix the error and repeat the mentioned prosses to test again.
 
 # Conclusion
