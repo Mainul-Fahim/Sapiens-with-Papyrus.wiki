@@ -59,7 +59,7 @@ Then update it to the following, adding in the highlighted portions:
 
 Save and exit `test_models.py.`
 
-This is an example of what can be tested. The more logic you add to your project, the more there is to test. If you add more logic to the save method or create new methods for the Post model, you would want to add more tests here. You can add them to the `test_post_has_slug method` or create new test methods, but their names must begin with test.
+If we add more logic to the save method or create new methods for the Post model, you would want to add more tests here. We can add them to the `test_post_has_slug method` or create new test methods, but their names must begin with test.
 
 # Step 3 — Using Django’s Test Client
 
