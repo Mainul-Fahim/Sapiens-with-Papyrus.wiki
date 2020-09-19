@@ -20,17 +20,17 @@ This will discover all files named with the pattern test*.py under the current d
 A test suite in Django is a collection of all the test cases in all the apps in your project. To make it possible for the Django testing utility to discover the test cases you have, you write the test cases in scripts whose names begin with test. In this step, you’ll create the directory structure and files for your test suite, and create an empty test case in it.
 
 Let’s create a folder to hold all our testing scripts. First, activate the virtual environment:
-`cd ~/my_book_app`
+`cd ~/my_blog_app`
 `. env/bin/activate`
 
 Then navigate to the blogsite app directory, the folder that contains the models.py and views.py files, and then create a new folder called tests:
 
-`cd ~/my_book_app/book/booksite`
+`cd ~/my_blog_app/blog/blogsite`
 `mkdir tests`
 
 Next, you’ll turn this folder into a Python package, so add an __init__.py file:
 
-`cd ~/my_book_app/book/booksite/tests`
+`cd ~/my_blog_app/blog/blogsite/tests`
 `touch __init__.py`
 
 You’ll now add a file for testing your models and another for testing your views:
@@ -47,7 +47,7 @@ In this step, you will test the logic of the code written in the `models.py` fil
 
 Let’s begin by looking at the code you already have in your `models.py` file for the save method of the Post model:
 
-`cd ~/my_book_app/book/booksite`
+`cd ~/my_blog_app/blog/blogsite`
 `nano models.py`
 
 To test this, go back to `test_models.py`:
